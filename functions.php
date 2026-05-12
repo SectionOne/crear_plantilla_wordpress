@@ -180,3 +180,15 @@ function starter_academy_body_classes( $classes ) {
     return $classes;
 }
 add_filter( 'body_class', 'starter_academy_body_classes' );
+
+
+/* ----------------------------------------------------------
+   6. TIEMPO DE LECTURA ESTIMADO
+   ---------------------------------------------------------- */
+
+function starter_academy_tiempo_lectura() {
+    $contenido = get_post_field( 'post_content', get_the_ID() );
+    $palabras  = str_word_count( strip_tags( $contenido ) );
+    $minutos   = max( 1, ceil( $palabras / 200 ) );
+    return $minutos . ' min de lectura';
+}
