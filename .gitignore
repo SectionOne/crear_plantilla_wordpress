@@ -1,0 +1,22 @@
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Node (por si usamos herramientas de build)
+node_modules/
+package-lock.json
+
+# Logs
+*.log
+
+# Backups
+*~
+*.bak
+*.swp
